@@ -3,8 +3,8 @@
 # Cada IP vem de uma armadilha de porta num roteador MikroTik (tentativa de conexão numa porta sem uso). As listas são cumulativas: nível 1 inclui o 2, que inclui o 3.
 # Homepage: https://github.com/Dailison/AD-DNS-Guard-Blocklists
 # Source: 2D Threat Intelligence — armadilhas em roteadores MikroTik
-# Last modified: 2026-12-28T00:56:56Z
-# Entries: 14115
+# Last modified: 2026-12-28T01:24:38Z
+# Entries: 14119
 #
 # Uso: um IP por linha, IPv4 e depois IPv6 (comentários começam com #).
 #  - MikroTik: importe para um address-list (veja o README) e descarte na chain raw/prerouting ou input.
@@ -6940,6 +6940,7 @@
 103.29.69.181
 103.30.91.130
 103.31.82.141
+103.31.93.63
 103.31.100.51
 103.39.66.228
 103.42.198.177
@@ -7505,6 +7506,7 @@
 112.3.44.97
 112.4.228.148
 112.6.128.186
+112.7.98.42
 112.8.170.90
 112.8.199.75
 112.19.85.153
@@ -8495,6 +8497,7 @@
 138.0.85.45
 138.0.85.46
 138.0.85.47
+138.0.226.77
 138.0.226.79
 138.0.226.88
 138.0.239.38
@@ -11556,6 +11559,7 @@
 191.17.46.148
 191.23.27.137
 191.54.142.10
+191.97.137.251
 191.97.255.126
 191.98.239.249
 191.101.96.235
